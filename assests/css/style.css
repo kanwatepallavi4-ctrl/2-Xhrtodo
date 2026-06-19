@@ -1,0 +1,23 @@
+.card{
+    flex : 1;
+    height :100%;
+    
+} 
+body{
+    background-color: beige;
+}
+.title{ 
+    font-size:20px;
+}
+
+.spinner{
+     top: 0;
+     left: 0;
+     background-color: rgb(255,255,255,0.66);
+     height: 100%;
+     width: 100%;
+     position: fixed;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+ } 
